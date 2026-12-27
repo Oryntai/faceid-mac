@@ -1,0 +1,16 @@
+.DS_Store
+.claude/
+build/
+
+# Кадры с лицом владельца — не публикуем
+/samples/
+/probe/out/
+# Эмбеддинги чужих лиц и веса модели (лицензия InsightFace: только некоммерческое использование)
+/app/Tests/strangers.bin
+/app/Models/
+
+# Лаборатория: скачанное и промежуточное
+/lab/dl/
+/lab/work/
+/lab/bin/
+/lab/.venv/
